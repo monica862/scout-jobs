@@ -370,6 +370,7 @@ ROLES = [
     {
         "slug": "antares-labs-business-development-lead",
         "active": True,
+        "listed": False,
         "title": "Business Development Lead",
         "company": "Antares Labs",
         "location": "Remote (US), 30-40% travel",
@@ -418,6 +419,60 @@ ROLES = [
             ("Initial screen", "With Stephanie: background and fit (30 min)"),
             ("CRO interview", "With Amit Sarin: sales experience and strategy (30 min)"),
             ("Meet the CEO", "Handling complex sales scenarios (30 min)"),
+        ],
+    },
+    {
+        "slug": "roger-healthcare-implementation-specialist",
+        "active": True,
+        "title": "Implementation Specialist",
+        "company": "Roger Healthcare",
+        "location": "San Francisco, hybrid",
+        "tag": "Hiring 3-4",
+        "card_comp": "$137K - $204K OTE",
+        "card_blurb": "Own every customer's first chapter at an AI healthcare startup, taking home health agencies from signed contract to real clinician adoption.",
+        "facts": [
+            ("OTE", "$137K - $204K", "10-20% variable on top of base"),
+            ("Base", "$125K - $170K", "higher for more experienced candidates, plus equity"),
+            ("Experience", "3+ years", "implementation or onboarding at a B2B SaaS startup"),
+            ("Openings", "3-4 hires", "a team being built now"),
+        ],
+        "callout": ("Multiple seats.", "Roger is hiring 3-4 Implementation Specialists, and the hiring team moves fast on candidates."),
+        "about_title": "About Roger Healthcare",
+        "about": {
+            "lead": "Roger builds AI-powered clinical documentation for home health.",
+            "paras": [
+                "Home health clinicians can spend hours a day on charting. Roger lets them dictate OASIS and routine visit notes by voice and syncs the documentation into the agency's EHR, so nurses get their evenings back and spend more time on patient care.",
+                "Founded in 2023 by AI researchers from Cornell and Amazon Alexa and backed by SignalFire, Roger is already deployed to thousands of clinicians at agencies serving tens of thousands of patients.",
+            ],
+        },
+        "opportunity": {
+            "lead": "Own the first chapter of every customer's journey with Roger.",
+            "paras": [
+                "You'll guide new agencies and clinicians from signed contract to confident, daily use of the product: running kickoff, configuring accounts, training clinicians, and watching onboarding health closely so no rollout stalls or goes quiet.",
+                "This is not a passive support role. You'll own each implementation end to end, and your success is measured by how quickly and how well clinicians reach real adoption.",
+            ],
+        },
+        "own": [
+            ("Onboarding.", "Own implementations from kickoff to go-live with clear plans and timelines."),
+            ("Clinician training.", "Lead live and virtual training, with hands-on support in the first weeks of use."),
+            ("Onboarding health.", "Track activation and early usage, flag stalled or at-risk rollouts, and act before they slip."),
+            ("Go-live readiness.", "Run readiness checks on setup, provisioning, workflows, and training coverage."),
+            ("Playbook and feedback.", "Build repeatable guides, relay field learnings to Product and Engineering, and hand healthy accounts to Customer Success."),
+        ],
+        "must": [
+            "3+ years in implementation, onboarding, or customer success at a B2B SaaS startup (under about 300 employees)",
+            "You've supported non-technical users through rollouts and trained them to real adoption",
+            "You've managed 3-5 implementations at once, each lasting about two months",
+            "US work authorization (no visa sponsorship)",
+        ],
+        "bonus": [
+            "Experience at AI healthcare or EHR companies like Abridge, Notable, Stedi, Tennr, or Assort Health",
+        ],
+        "steps": [
+            ("Hiring manager interview", "Implementation experience, project management, and startup readiness (30 min)"),
+            ("Practical assessment", "Run a mock training session (60 min)"),
+            ("Role-play interview", "Working with users and leadership (45 min)"),
+            ("Final round", "Presentations and meeting the team (2.5 hours)"),
         ],
     },
 ]
