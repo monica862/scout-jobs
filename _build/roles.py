@@ -15,8 +15,8 @@ GETCRUX_ABOUT = {
 ROLES = [
     {
         "slug": "getcrux-founding-ae",
-        "active": True,
-        "listed": False,
+        "listed": True,
+        "active": False,
         "title": "Founding Account Executive",
         "company": "GetCrux",
         "location": "Remote (US)",
@@ -62,8 +62,8 @@ ROLES = [
     },
     {
         "slug": "getcrux-founding-csm",
+        "listed": True,
         "active": True,
-        "listed": False,
         "title": "Founding Customer Success Manager",
         "company": "GetCrux",
         "location": "Remote (US)",
@@ -110,8 +110,7 @@ ROLES = [
     },
     {
         "slug": "turtles-head-of-customer-support",
-        "active": True,
-        "listed": False,
+        "active": False,
         "title": "Head of Customer Support",
         "company": "Turtles",
         "location": "Remote (US or Canada)",
@@ -221,8 +220,7 @@ ROLES = [
     },
     {
         "slug": "dealops-founding-ae",
-        "active": True,
-        "listed": False,
+        "active": False,
         "title": "Founding Account Executive",
         "company": "Dealops",
         "location": "San Francisco, in person",
@@ -267,7 +265,7 @@ ROLES = [
     },
     {
         "slug": "p1-ai-founding-ae",
-        "active": True,
+        "active": False,
         "title": "Founding Account Executive",
         "company": "P-1 AI",
         "location": "Remote (South Bay or Canada)",
@@ -315,7 +313,7 @@ ROLES = [
     },
     {
         "slug": "hyphenate-customer-success-manager",
-        "active": True,
+        "active": False,
         "title": "Customer Success Manager",
         "company": "Hyphenate",
         "location": "New York (Midtown South), in office",
@@ -369,8 +367,7 @@ ROLES = [
     },
     {
         "slug": "antares-labs-business-development-lead",
-        "active": True,
-        "listed": False,
+        "active": False,
         "title": "Business Development Lead",
         "company": "Antares Labs",
         "location": "Remote (US), 30-40% travel",
