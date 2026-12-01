@@ -163,6 +163,59 @@ ROLES = [
         ],
     },
     {
+        "slug": "collectwise-founding-csm",
+        "active": True,
+        "title": "Founding Customer Success Manager",
+        "company": "CollectWise",
+        "location": "New York (NoMad), on-site",
+        "tag": "First CS hire",
+        "card_comp": "$160K - $210K OTE + equity",
+        "card_blurb": "Be the first CSM at an AI fintech whose agents already outperform human collectors 2x, owning the customer book and the revenue that grows from it.",
+        "facts": [
+            ("OTE", "$160K - $210K", "commission paid monthly on expansion"),
+            ("Base", "$130K - $150K", "plus competitive equity"),
+            ("Experience", "3 - 10 years", "owning a post-sale B2B book"),
+            ("Team", "About 8 people", "working directly with the founders"),
+        ],
+        "callout": ("Brand new search.", "CollectWise just opened this role, so you'd be among the first candidates they see."),
+        "about_title": "About CollectWise",
+        "about": {
+            "lead": "CollectWise builds AI agents that automate debt recovery end to end.",
+            "paras": [
+                "Its agents handle late-stage collections and already outperform human collectors 2x, at a fraction of the cost. It's a small, fast team of about 8 in NoMad, working closely across the founders and engineering.",
+            ],
+        },
+        "opportunity": {
+            "lead": "Be CollectWise's first Customer Success Manager, owning every customer relationship after go-live and the revenue that grows from it.",
+            "paras": [
+                "This is a hands-on role at the intersection of customer success, account management, and operations. You'll tune customers' AI agents and workflows, work with engineering on harder issues, and grow accounts into more products and use cases. Success is measured by customer satisfaction, retention, expansion, adoption, and customer results.",
+            ],
+        },
+        "own": [
+            ("Your book.", "Be the primary point of contact for every live customer, with regular check-ins and proactive communication."),
+            ("Expansion.", "Drive upsell and cross-sell, increase platform usage, and grow customers into new products and use cases."),
+            ("Performance.", "Monitor usage and results, and optimize AI agents, prompts, workflows, and outreach strategies to improve them."),
+            ("Business reviews.", "Prepare reports and presentations that show results and recommend improvements."),
+            ("Issue resolution.", "Troubleshoot and adjust configurations, escalate to engineering when needed, and keep customers informed throughout."),
+            ("Rollouts.", "Support new implementations, use cases, and product launches, plus onboarding and vendor diligence questionnaires."),
+        ],
+        "must": [
+            "3 - 10 years owning a book of post-sale B2B accounts as a CSM or account manager",
+            "You've owned upsell, cross-sell, and retention revenue on mid-market or enterprise accounts",
+            "You've run QBRs or performance reviews with recommendations based on usage and results data",
+            "US work authorization (no visa sponsorship)",
+        ],
+        "bonus": [
+            "CS or account management on a technical or AI product (AI agents, workflow automation, APIs), ideally configuring it for customers",
+            "Experience in collections, debt recovery, fintech, or lending, or selling to agencies, debt buyers, law firms, or banks",
+        ],
+        "steps": [
+            ("Intro call", "Background and role fit (30 min)"),
+            ("Case study and presentation", "Analyze performance data and present a growth strategy (60 min)"),
+            ("Team and founder interview", "Culture fit and technical communication (45 min)"),
+        ],
+    },
+    {
         "slug": "mending-delivery-client-success",
         "active": True,
         "title": "Delivery and Client Success Expert",
