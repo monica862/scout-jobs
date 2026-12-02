@@ -216,6 +216,58 @@ ROLES = [
         ],
     },
     {
+        "slug": "freehand-ai-deployment-strategist",
+        "active": True,
+        "title": "AI Deployment Strategist",
+        "company": "Freehand",
+        "location": "San Francisco, hybrid",
+        "tag": "Hiring 6",
+        "card_comp": "$150K - $180K OTE + equity",
+        "card_blurb": "Own end-to-end rollouts of AI agents for accounts payable at companies like Apple, Meta, J&J and Unilever, with a direct line to the C-suite.",
+        "facts": [
+            ("OTE", "$150K - $180K", "up to $200K for exceptional profiles"),
+            ("Base", "$120K - $150K", "plus competitive equity"),
+            ("Experience", "1 - 5 years", "consulting, banking or procurement, then startup"),
+            ("Visa", "Transfers OK", "e.g. OPT, H-1B transfer"),
+        ],
+        "callout": ("Hiring a cohort.", "Freehand is bringing on about six Deployment Strategists, and leadership is closely involved in every search."),
+        "about_title": "About Freehand",
+        "about": {
+            "lead": "Freehand builds AI agents that run accounts payable for large enterprises.",
+            "paras": [
+                "Its customers include Apple, Meta, J&J, Cardinal Health and Unilever. Freehand runs lean: one strategist owns a $5-6M account, rather than a big deployment team per customer.",
+            ],
+        },
+        "opportunity": {
+            "lead": "Own the implementation and success of Freehand's AI agents at Fortune 100 companies, from first kickoff to go-live and beyond.",
+            "paras": [
+                "This is not a hand-holding role. You'll lead structured conversations with CFOs, Chief Supply Chain Officers and 10-15 person steering committees, push customers toward best practices, and bring a point of view you're willing to defend. Your decisions shape both customer outcomes and the product itself.",
+            ],
+        },
+        "own": [
+            ("Enterprise onboarding.", "Lead deployments end to end, from pre-sales kickoff and blueprinting through integration setup and go-live, across 5-6 accounts at a time."),
+            ("Executive relationships.", "Own relationships with CFOs, Chief Supply Chain Officers and steering committees, presenting early wins and driving adoption."),
+            ("Strategic advice.", "Push customers toward best practices rather than just fulfilling requests."),
+            ("Product direction.", "Partner with product and engineering to turn customer insight into roadmap decisions."),
+            ("Cross-functional work.", "Support pre-sales on PoCs and demos, and guide junior analysts on integration and data work."),
+        ],
+        "must": [
+            "Either: big-company plus startup experience with a digital procurement or P2P background, or 1-2+ years as an analyst at a top consulting firm (McKinsey, Bain, BCG) or investment bank, ideally followed by startup experience",
+            "Polished, customer-ready communicator who can lead and structure conversations with enterprise executives",
+            "Post-sale enterprise implementation experience, leading deployments from kickoff to go-live",
+            "Strong undergrad degree, for example in engineering, economics or business",
+        ],
+        "bonus": [
+            "Hands-on experience with ERP, TMS or spend management platforms such as SAP, Oracle or Coupa",
+            "Founder or founding team experience",
+        ],
+        "steps": [
+            ("Hiring manager interview", "Background and fit with the Head of People (1 hour)"),
+            ("CTO / Head of Product interview", "Deep dive on your experience and skills (45 min)"),
+            ("Co-founder interview", "How you'd represent Freehand with C-level customers (30 min)"),
+        ],
+    },
+    {
         "slug": "mending-delivery-client-success",
         "active": True,
         "title": "Delivery and Client Success Expert",
