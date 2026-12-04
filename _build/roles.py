@@ -577,4 +577,59 @@ ROLES = [
             ("Final round", "Presentations and meeting the team (2.5 hours)"),
         ],
     },
+    {
+        "slug": "agave-account-executive",
+        "active": True,
+        "title": "Account Executive",
+        "company": "Agave",
+        "location": "Remote (US)",
+        "tag": "Full-cycle AE",
+        "card_comp": "$140K - $225K OTE + equity",
+        "card_blurb": "Own the full sales cycle with the CEO at a YC and Accel-backed AI finance platform for construction, with 500+ customers and a motion that already works.",
+        "facts": [
+            ("OTE", "$140K - $225K", "about 50/50, uncapped commission"),
+            ("Base", "$70K - $112.5K", "plus competitive equity"),
+            ("Experience", "2+ years", "quota-carrying AE at a B2B SaaS startup"),
+            ("Visa", "Transfers OK", "e.g. OPT, H-1B transfer"),
+        ],
+        "callout": ("A motion that already works.", "You'll start with existing pipeline, strong inbound and partner referrals, a tidy CRM, and experts on every demo."),
+        "about_title": "About Agave",
+        "about": {
+            "lead": "Agave is the AI financial operations platform for construction.",
+            "paras": [
+                "Construction is a $12T industry that still runs on software built 20-40 years ago, much of it on-prem with no APIs. Agave spent three years building the rails to read and write across those systems, and now uses them to deploy AI for invoicing, expenses, compliance, and billing.",
+                "Agave just raised a $15M Series A led by Accel ($20M+ total), with backing from Y Combinator and investors from Procore, Autodesk, and Plaid. It has 500+ customers, and its three co-founders have worked together for 12+ years across Graphiq (acquired by Amazon) and Amazon.",
+            ],
+        },
+        "opportunity": {
+            "lead": "Help Agave's CEO take the company from millions in ARR to tens of millions.",
+            "paras": [
+                "You'll run the day-to-day sales cycle and work with the CEO and co-founder on everything revenue, from ICP and go-to-market strategy to pricing and contract terms. The CTO will ask for your input when planning sprints and new features.",
+                "Agave is looking for a hungry, scrappy AE who wants to write a better playbook, not just run an existing one. Your impact will reach well beyond the ARR you close.",
+            ],
+        },
+        "own": [
+            ("Pipeline.", "Research prospects, generate leads, and build Agave's outbound motion as it enters new construction segments."),
+            ("Outreach.", "Email, cold calls, job-site visits, and conferences, plus the inbound and referral leads from partners who co-sell with Agave."),
+            ("Closing.", "Run discovery, demos with Agave's technical experts, ROI cases, proposals, and contract negotiation."),
+            ("Sales process.", "Improve scripts, templates, CRM workflows, and dashboards, and run the weekly company-wide Sales Review."),
+            ("Cross-team work.", "Partner with Customer Success, Engineering, and Product to keep customers happy."),
+        ],
+        "must": [
+            "2+ years as a quota-carrying, full-cycle AE at a B2B SaaS startup, ideally Series C or earlier",
+            "Strong quota attainment closing 5 - 6 figure contracts",
+            "Exceptional written and spoken communication",
+            "A history of high performance, in school, work, or beyond",
+        ],
+        "bonus": [
+            "You've sold software into construction or another blue-collar industry",
+            "Familiarity with accounting concepts",
+        ],
+        "steps": [
+            ("Recruiter screen", "With Agave's talent team (20 min)"),
+            ("Experience deep dive", "Your sales history and 1-2 of your toughest deals (30 min)"),
+            ("Mock discovery call", "Run discovery with a team member playing the prospect (45 min)"),
+            ("Onsite", "Half day in San Francisco with the team, travel paid (5 hours)"),
+        ],
+    },
 ]
