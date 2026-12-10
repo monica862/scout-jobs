@@ -164,7 +164,7 @@ ROLES = [
     },
     {
         "slug": "collectwise-founding-csm",
-        "active": False,
+        "active": True,
         "title": "Founding Customer Success Manager",
         "company": "CollectWise",
         "location": "New York (NoMad), on-site",
