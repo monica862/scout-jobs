@@ -63,7 +63,7 @@ ROLES = [
     {
         "slug": "getcrux-founding-csm",
         "listed": True,
-        "active": True,
+        "active": False,
         "title": "Founding Customer Success Manager",
         "company": "GetCrux",
         "location": "Remote (US)",
@@ -164,7 +164,7 @@ ROLES = [
     },
     {
         "slug": "collectwise-founding-csm",
-        "active": True,
+        "active": False,
         "title": "Founding Customer Success Manager",
         "company": "CollectWise",
         "location": "New York (NoMad), on-site",
@@ -217,7 +217,7 @@ ROLES = [
     },
     {
         "slug": "freehand-ai-deployment-strategist",
-        "active": True,
+        "active": False,
         "title": "AI Deployment Strategist",
         "company": "Freehand",
         "location": "San Francisco, hybrid",
@@ -579,7 +579,7 @@ ROLES = [
     },
     {
         "slug": "agave-account-executive",
-        "active": True,
+        "active": False,
         "title": "Account Executive",
         "company": "Agave",
         "location": "Remote (US)",
@@ -684,6 +684,63 @@ ROLES = [
             ("Head of sales interview", "Your sales experience and strategic thinking, with the CRO (30 min)"),
             ("Sales presentation", "Present and demo to a group, showing how you sell consultatively (45 min)"),
             ("Executive interview", "Culture fit and your vision for building the sales motion (30 min)"),
+        ],
+    },
+    {
+        "slug": "roger-healthcare-customer-success-manager",
+        "active": True,
+        "title": "Customer Success Manager",
+        "company": "Roger Healthcare",
+        "location": "San Francisco, hybrid",
+        "tag": "Hiring 3-4",
+        "card_comp": "$175K - $200K OTE + equity",
+        "card_blurb": "Be the go-to partner for clinicians at an AI healthcare startup, owning onboarding, training and adoption on a small, high-touch book.",
+        "facts": [
+            ("OTE", "$175K - $200K", "bonus tied to account retention"),
+            ("Base", "$150K - $170K", "plus competitive equity"),
+            ("Experience", "3 - 8 years", "customer-facing work at an early-stage startup"),
+            ("Openings", "3-4 hires", "a top priority for the team"),
+        ],
+        "callout": ("Top priority hire.", "Roger is adding 3-4 CSMs and recently raised the pay range to attract strong people."),
+        "about_title": "About Roger Healthcare",
+        "about": {
+            "lead": "Roger builds AI-powered clinical documentation for home health.",
+            "paras": [
+                "Home health clinicians can spend hours a day on charting. Roger lets them dictate OASIS and routine visit notes by voice and syncs the documentation into the agency's EHR, so nurses get their evenings back and spend more time on patient care.",
+                "Founded in 2023 by AI researchers from Cornell and Amazon Alexa and backed by SignalFire, Roger is already deployed to thousands of clinicians at agencies serving tens of thousands of patients.",
+            ],
+        },
+        "opportunity": {
+            "lead": "Help clinicians get the most out of Roger, from their first day on the product onward.",
+            "paras": [
+                "You'll be on the front lines, working directly with clinicians: supporting onboarding, running training, and keeping a close eye on how they use the product so nobody gets stuck.",
+                "This is a hands-on seat for a fast learner who is operational, analytical and genuinely warm, someone who can turn a frustrated customer into a fan and who cares about improving care for patients at home.",
+            ],
+        },
+        "own": [
+            ("Clinician relationships.", "Be the direct point of contact for clinicians through onboarding, training and ongoing engagement."),
+            ("Success operations.", "Run day-to-day scheduling, follow-ups, record-keeping and internal coordination."),
+            ("Training.", "Create and maintain guides and resources that help clinicians learn the product."),
+            ("Usage insight.", "Track clinician usage and engagement, and flag trends to the team."),
+            ("Product feedback.", "Capture what clinicians tell you and bring it back to shape the product and success strategy."),
+        ],
+        "must": [
+            "3-8 years in a customer-facing, highly operational role at a tech company",
+            "Experience at an early-stage, fast-growing startup (Seed to Series B)",
+            "Hands-on onboarding and training of non-technical users",
+            "Able to work hybrid in San Francisco, 3-4 days a week in the office",
+            "Bachelor's degree and US work authorization (no visa sponsorship)",
+        ],
+        "bonus": [
+            "Experience at a healthcare AI or EHR startup, like Abridge, DeepScribe, Ambience, Notable or Suki",
+            "Comfortable with tools like HubSpot, Canva and Airtable",
+            "A personal reason you want to work in healthcare",
+        ],
+        "steps": [
+            ("Hiring manager screen", "Your background and what draws you to Roger"),
+            ("Take-home", "Try the Roger platform and record a short video presentation (90 min)"),
+            ("Second round", "A deeper conversation with the team"),
+            ("Onsite", "Meet the team in San Francisco"),
         ],
     },
 ]
