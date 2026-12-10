@@ -632,4 +632,58 @@ ROLES = [
             ("Onsite", "Half day in San Francisco with the team, travel paid (5 hours)"),
         ],
     },
+    {
+        "slug": "edsights-founding-account-executive",
+        "active": True,
+        "title": "Founding Account Executive, Atlas",
+        "company": "EdSights",
+        "location": "Remote (US)",
+        "tag": "Founding AE",
+        "card_comp": "$250K - $300K OTE",
+        "card_blurb": "Be the first AE selling Atlas, a new student success CRM, to colleges and universities, with a clear path to building and leading the team.",
+        "facts": [
+            ("OTE", "$250K - $300K", "on a $125K - $150K base"),
+            ("Location", "Remote (US)", "1-3 trips a quarter for campus visits and conferences"),
+            ("Experience", "5+ years", "full-cycle AE selling SaaS to higher ed"),
+            ("Backing", "$80M", "growth investment from JMI Equity"),
+        ],
+        "callout": ("Founding seat.", "You'll be the first AE on Atlas, writing the playbook that becomes the team's, with a clear path to leading the team as it grows."),
+        "about_title": "About EdSights",
+        "about": {
+            "lead": "EdSights helps colleges understand what their students are actually thinking and feeling, so they can act before small struggles become big problems.",
+            "paras": [
+                "Its Student Voice AI holds real-time conversations with students, surfaces the real drivers of attrition like financial stress, mental health and belonging, and feeds those insights into student success and enrollment work.",
+                "EdSights partners with 300+ colleges and universities and is backed by an $80M investment from JMI Equity. The Washington Post has said it may have the world's most valuable data set on what college students need.",
+            ],
+        },
+        "opportunity": {
+            "lead": "Sell Atlas, EdSights' new Student Success CRM, as its founding Account Executive.",
+            "paras": [
+                "Atlas brings EdSights' fast-growing products into one platform, and institutions choosing it are making a long-term system decision. You'll own the full sales cycle, build outreach and positioning from scratch, and help prove the model across higher education.",
+                "There's no playbook yet, and the one you write will become the team's. This is a high-visibility seat working closely with the CRO and product, with a clear path to building and leading the sales team.",
+            ],
+        },
+        "own": [
+            ("Pipeline.", "Research and map target institutions and lead your own outbound prospecting."),
+            ("Senior conversations.", "Run discovery, demos and presentations for provosts and enrollment, student success and advising leaders."),
+            ("Closing.", "Build proposals, negotiate, and guide institutions through procurement and RFPs."),
+            ("Forecasting.", "Manage your pipeline end to end and forecast accurately."),
+            ("Go-to-market.", "Shape messaging, pricing and qualification with leadership and product, based on what you hear in the field."),
+        ],
+        "must": [
+            "5+ years as a full-cycle Account Executive selling SaaS to colleges and universities",
+            "You've closed $40K+ ACV deals with 4+ month, committee-driven sales cycles, including procurement and RFPs",
+            "You build your own pipeline through outbound prospecting",
+            "Based in the US, with US work authorization (no visa sponsorship)",
+        ],
+        "bonus": [
+            "You've sold a higher-ed CRM or student lifecycle product, like enrollment, recruitment, advising or student success software",
+            "Founding AE or early-stage startup experience, or you've built a sales motion from scratch",
+        ],
+        "steps": [
+            ("Head of sales interview", "Your sales experience and strategic thinking, with the CRO (30 min)"),
+            ("Sales presentation", "Present and demo to a group, showing how you sell consultatively (45 min)"),
+            ("Executive interview", "Culture fit and your vision for building the sales motion (30 min)"),
+        ],
+    },
 ]
