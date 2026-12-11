@@ -14,6 +14,65 @@ GETCRUX_ABOUT = {
 
 ROLES = [
     {
+        "slug": "walnut-account-manager-partner-growth",
+        "active": True,
+        "title": "Account Manager, Partner Growth",
+        "company": "Walnut Insurance",
+        "location": "Remote (Canada)",
+        "tag": "Account Management",
+        "card_comp": "$115K - $145K CAD base, up to $190K OTE",
+        "card_blurb": "Own and grow live embedded insurance programs with Partners like BMO, TELUS, National Bank and Wealthsimple.",
+        "facts": [
+            ("Base", "$115K - $145K CAD", "plus competitive equity"),
+            ("OTE", "$135K - $190K CAD", "uncapped bonus on revenue growth and retention"),
+            ("Experience", "5+ years", "AM, partnerships or BD in B2B fintech or insurtech"),
+            ("Location", "Remote", "Canada only, no visa sponsorship"),
+        ],
+        "callout": ("Revenue is already live.", "Your Partners are launched and generating revenue, so the job is growing them, not cold selling."),
+        "about_title": "About Walnut",
+        "about": {
+            "lead": "Walnut is Canada's leading embedded insurance platform.",
+            "paras": [
+                "Banks, lenders, fintechs, telcos and property platforms use Walnut to launch insurance inside their own products in 90 days. Partners include BMO, TELUS, National Bank, Wealthsimple, VIVA Finance and Securian.",
+                "In embedded insurance, revenue arrives after launch, not at signature, which is why Walnut is building a dedicated Account Management team.",
+            ],
+        },
+        "opportunity": {
+            "lead": "Own a portfolio of established Canadian Partner programs and grow the revenue they generate.",
+            "paras": [
+                "This isn't traditional account management. Walnut wants a product-minded, BD-focused AM who spots where insurance belongs in a Partner's customer journey, builds the case and the test, and runs the growth program end to end.",
+                "You'll work alongside Walnut's leadership on the largest Partners, help shape a newly formed team, and build the track record to step into a senior role as it scales.",
+            ],
+        },
+        "own": [
+            ("The book.", "Be the primary owner of your Partners, from day-to-day teams to project sponsors: check-ins, business reviews, annual planning and revenue forecasts."),
+            ("Revenue growth.", "Hit targets on net revenue retention, expansion and attachment rate by finding new placements, channels and lifecycle moments, and A/B testing flows, messaging and campaigns."),
+            ("New business inside your accounts.", "Scope new products and programs, build the commercial case and lead it to agreement, with exec support on larger deals."),
+            ("Problem solving.", "Diagnose underperforming programs and integration issues, and fix them with Product, Engineering, Implementation and carrier Partners."),
+            ("Building with AI.", "Make your own reporting, dashboards, account prep, prototypes and landing pages, and share what works."),
+            ("New launches.", "Work with Implementation to launch new Partners, then own the relationship."),
+        ],
+        "must": [
+            "5+ years in account management, partnerships or business development in B2B fintech or insurtech, carrying a revenue or expansion target",
+            "You've owned and beaten a revenue target through multi-stakeholder account expansion (net new revenue, not just retention)",
+            "Experience managing top-of-mid-market or enterprise accounts",
+            "You use AI daily and have built your own agents, automations, dashboards or reports",
+            "You use data (conversion, revenue, cancellations) to find opportunities and run A/B tests",
+            "Based in Canada with existing work authorization (no visa sponsorship)",
+        ],
+        "bonus": [
+            "Background in fintech, insurtech or B2B SaaS serving regulated customers (financial services, lending, telecom)",
+            "MEDDPICC or BANT",
+            "French",
+        ],
+        "steps": [
+            ("Hiring manager interview", "With Henry, VP Product & Growth (30 min)"),
+            ("COO interview", "With Jil, COO (30 min)"),
+            ("Panel", "Q&A plus an AI show-and-tell of something you've built (60 min)"),
+            ("CEO interview", "Final conversation with Derek, CEO"),
+        ],
+    },
+    {
         "slug": "getcrux-founding-ae",
         "listed": True,
         "active": False,
